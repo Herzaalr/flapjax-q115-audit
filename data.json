@@ -117,7 +117,7 @@
    "funder_block": 8383429,
    "funder_time_cot": null,
    "funder_amount_bnb": null,
-   "evidence": "DRAINED WALLET, earliest episode bounded by first outgoing tx at block 8385985: first nonzero balance at block 8383429 (balance 0 at 8383428; 0 at spot checks), but 0 direct value txs in that block \u2014 internal funding or ambiguous. Needs manual review. Re-checked at latest block 137780567 (2026-12-06): code=0x, nonce=45, BNB balance=0 wei. Ambiguity stands: no direct value tx identifies the first funder.",
+   "evidence": "DRAINED WALLET, earliest episode bounded by first outgoing tx at block 8385985: first nonzero balance at block 8383429 (balance 0 at 8383428; 0 at spot checks), but 0 direct value txs in that block - internal funding or ambiguous. Needs manual review. Re-checked at latest block 137780567 (2026-12-06): code=0x, nonce=45, BNB balance=0 wei. Ambiguity stands: no direct value tx identifies the first funder.",
    "flapjax_received": 15000,
    "transfer_count": 1,
    "_done": true
