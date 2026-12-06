@@ -24,7 +24,7 @@
 | FLAPJAX transferred INTO the treasury in the day | **4,573,741.71464024** (1 transfer, block 135481120 - see Completeness) |
 | Transfers I could not explain | **None** (every transfer is receipt-verified). See "Unexplained / unattributable" for the 3 never-funded recipients and the 1 ambiguous one. |
 
-**7 transfers** in the day. They fall into 3 cluster(s): **1 transfer at 01:16 COT** (25,000 FLAPJAX); **1 transfer at 04:19 COT** (25,000 FLAPJAX); **3 transfers at 13:16 COT** (25,000 + 15,000 + 15,000 FLAPJAX, about one every 8 seconds); **1 transfer at 18:27 COT** (15,000 FLAPJAX); **1 transfer at 22:13 COT** (15,000 FLAPJAX). Every amount is an exact round number. No other treasury-out FLAPJAX transfer exists in the day's block range - the full-range log scan returned 0 logs outside the transfers above.
+**7 transfers** in the day, in 5 time groups: **1 transfer at 01:16 COT** (25,000 FLAPJAX); **1 transfer at 04:19 COT** (25,000 FLAPJAX); **3 transfers at 13:16 COT** (25,000 + 15,000 + 15,000 FLAPJAX, about one every 8 seconds); **1 transfer at 18:27 COT** (15,000 FLAPJAX); **1 transfer at 22:13 COT** (15,000 FLAPJAX). Every amount is an exact round number. No other treasury-out FLAPJAX transfer exists in the day's block range - the full-range log scan returned 0 logs outside the transfers above.
 
 ## The transfers - complete table
 
